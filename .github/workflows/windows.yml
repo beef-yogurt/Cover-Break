@@ -1,0 +1,59 @@
+# Keeps the Windows download up to date. It collects the app from the live game, builds the installer, tries it out, and releases it.
+name: Windows app
+on:
+  push: { branches: [main], paths: [app-version.txt, .github/workflows/windows.yml] }
+  schedule: [{ cron: '41 */6 * * *' }]
+  workflow_dispatch:
+permissions: { contents: write }
+concurrency: { group: windows }
+env: { GAME: 'https://break-cover-production.up.railway.app', GH_TOKEN: '${{ github.token }}' }
+jobs:
+  version:
+    runs-on: ubuntu-latest
+    outputs: { version: '${{ steps.v.outputs.version }}', build: '${{ steps.v.outputs.build }}' }
+    steps:
+      - uses: actions/checkout@v4
+      - id: v
+        name: Which version is live, and is it released yet
+        run: |
+          want=$(tr -d ' \r\n' < app-version.txt); live=''
+          for i in $(seq 1 60); do
+            live=$(curl -sf --max-time 60 "$GAME/health" | jq -r '.version // empty' || true)
+            if [ -n "$live" ] && { [ "$live" = "$want" ] || [ "$GITHUB_EVENT_NAME" != push ]; }; then break; fi
+            echo "live: ${live:-no answer}, waiting for $want"; sleep 20
+          done
+          [ -n "$live" ] || { echo 'The game did not answer.'; exit 1; }
+          case "$live" in *[!0-9.]*) echo 'Not a version number.'; exit 1;; esac
+          echo "version=$live" >> "$GITHUB_OUTPUT"
+          if gh release view "v$live" --json assets -q '.assets[].name' 2>/dev/null | grep -q Break-Cover-Setup.exe; then echo 'Already released.'; echo build=no >> "$GITHUB_OUTPUT"; else echo build=yes >> "$GITHUB_OUTPUT"; fi
+  build:
+    needs: version
+    if: needs.version.outputs.build == 'yes'
+    runs-on: windows-latest
+    env: { V: '${{ needs.version.outputs.version }}' }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Build the installer
+        shell: bash
+        run: |
+          mkdir app && cd app && curl -sf --retry 5 --max-time 300 -o parts.tgz "$GAME/app/parts.tgz" && tar -xzf parts.tgz && rm parts.tgz
+          npm ci --no-audit --no-fund && npx electron-builder --win --publish never
+        env: { CSC_IDENTITY_AUTO_DISCOVERY: 'false' }
+      - name: Install it and start it, like a player would
+        run: |
+          Start-Process app/dist/Break-Cover-Setup.exe -ArgumentList '/S' -Wait
+          $exe = Get-ChildItem "$env:LOCALAPPDATA/Programs" -Recurse -Filter 'Break Cover.exe' | Select-Object -First 1
+          if (-not $exe) { throw 'The installer did not install the game.' }
+          Start-Process $exe.FullName -ArgumentList '--windowed'
+          Start-Sleep 30
+          if (-not (Get-Process 'Break Cover' -ErrorAction SilentlyContinue)) { throw 'The game closed right after starting.' }
+          if (-not (Get-ChildItem $env:APPDATA -Recurse -Filter progress.json -ErrorAction SilentlyContinue)) { throw 'The game never reached the menu.' }
+          Stop-Process -Name 'Break Cover' -Force
+      - name: Release it
+        shell: bash
+        run: |
+          printf 'Download **Break-Cover-Setup.exe** and run it. The app opens the newest version by itself, so you only need this once.\n\nWindows may say it protected your PC, because the app is not signed: choose **More info**, then **Run anyway**.\n' > notes.md
+          gh release view "v$V" >/dev/null 2>&1 || gh release create "v$V" --target main --title "Break Cover $V for Windows" --notes-file notes.md
+          gh release upload "v$V" app/dist/Break-Cover-Setup.exe --clobber
