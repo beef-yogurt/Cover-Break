@@ -29,7 +29,7 @@ jobs:
   build:
     needs: version
     if: needs.version.outputs.build == 'yes'
-    strategy: { matrix: { include: [{ on: windows-latest, as: win }, { on: macos-latest, as: mac }, { on: ubuntu-latest, as: linux }] } }
+    strategy: { fail-fast: false, matrix: { include: [{ on: windows-latest, as: win }, { on: macos-15-intel, as: mac }, { on: ubuntu-latest, as: linux }] } } # an Intel Mac: GitHub is often short of the newer ones, and both make the same app
     runs-on: ${{ matrix.on }}
     timeout-minutes: 30
     steps:
@@ -63,6 +63,7 @@ jobs:
         with: { name: 'app-${{ matrix.as }}', path: out, compression-level: 0, retention-days: 1 }
   release:
     needs: [version, build]
+    if: always() && needs.version.outputs.build == 'yes'
     runs-on: ubuntu-latest
     env: { V: '${{ needs.version.outputs.version }}', GH_REPO: '${{ github.repository }}' }
     steps:
@@ -80,5 +81,8 @@ jobs:
 
           The app opens the newest version by itself, so you only need to install it once. How to open it the first time is on the [front page](https://github.com/beef-yogurt/Break-Cover#download).
           N
-          cd out; for f in Break-Cover-Setup.exe Break-Cover.dmg Break-Cover.AppImage Break-Cover.deb Break-Cover.apk; do [ -s "$f" ] || { echo "$f is missing"; exit 1; }; done
+          cd out
+          # no free Mac at GitHub today: the last Mac app stays, since it opens the newest version anyway. Everything else must be new
+          [ -s Break-Cover.dmg ] || gh release download --pattern Break-Cover.dmg || echo 'There is no earlier Mac app either.'
+          for f in Break-Cover-Setup.exe Break-Cover.dmg Break-Cover.AppImage Break-Cover.deb Break-Cover.apk; do [ -s "$f" ] || { echo "$f is missing"; exit 1; }; done
           gh release create "v$V" --target main --title "Break Cover $V" --notes-file ../notes.md Break-Cover*
