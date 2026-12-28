@@ -4,7 +4,9 @@ A third-person tactical cover shooter. Snap to cover, lean out, and push the lin
 
 ### [Play in your browser](https://break-cover-production.up.railway.app)
 
-Windows install: coming soon. The app and the browser version play together in the same rooms.
+### [Download for Windows](https://github.com/beef-yogurt/Break-Cover/releases/latest/download/Break-Cover-Setup.exe)
+
+The app and the browser version play together in the same rooms. Windows may say it protected your PC, because the app is not signed: choose **More info**, then **Run anyway**.
 
 ![A red Dome shield goes up while the squad pushes the crane yard](pictures/pier.jpg)
 
