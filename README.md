@@ -1,4 +1,4 @@
-<h1><img src="pictures/logo.png" alt="Break Cover" width="420"></h1>
+![Break Cover](pictures/banner.jpg)
 
 A third-person tactical cover shooter. Snap to cover, lean out, and push the line with your squad.
 
