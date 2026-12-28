@@ -45,20 +45,20 @@ jobs:
       - name: Install it and start it, like a player would (Windows)
         if: matrix.as == 'win'
         run: |
-          Start-Process app/dist/Break-Cover-Setup.exe -ArgumentList '/S' -Wait
-          $exe = Get-ChildItem "$env:LOCALAPPDATA/Programs" -Recurse -Filter 'Break Cover.exe' | Select-Object -First 1
+          Start-Process app/dist/Cover-Break-Setup.exe -ArgumentList '/S' -Wait
+          $exe = Get-ChildItem "$env:LOCALAPPDATA/Programs" -Recurse -Filter 'Cover Break.exe' | Select-Object -First 1
           if (-not $exe) { throw 'The installer did not install the game.' }
           Start-Process $exe.FullName -ArgumentList '--windowed'
           Start-Sleep 30
-          if (-not (Get-Process 'Break Cover' -ErrorAction SilentlyContinue)) { throw 'The game closed right after starting.' }
+          if (-not (Get-Process 'Cover Break' -ErrorAction SilentlyContinue)) { throw 'The game closed right after starting.' }
           if (-not (Get-ChildItem $env:APPDATA -Recurse -Filter progress.json -ErrorAction SilentlyContinue)) { throw 'The game never reached the menu.' }
-          Stop-Process -Name 'Break Cover' -Force
+          Stop-Process -Name 'Cover Break' -Force
       - name: Install it and start it, like a player would (Mac and Linux)
         if: matrix.as != 'win'
         run: bash app/try-app.sh app/dist
       - name: Collect the downloads
         shell: bash
-        run: mkdir out; for f in Break-Cover-Setup.exe Break-Cover.dmg Break-Cover.AppImage Break-Cover.deb; do [ -f "app/dist/$f" ] && mv "app/dist/$f" out/; done; if [ ${{ matrix.as }} = linux ]; then cp app/Break-Cover.apk out/; fi; ls -l out
+        run: mkdir out; for f in Cover-Break-Setup.exe Cover-Break.dmg Cover-Break.AppImage Cover-Break.deb; do [ -f "app/dist/$f" ] && mv "app/dist/$f" out/; done; if [ ${{ matrix.as }} = linux ]; then cp app/Cover-Break.apk out/; fi; ls -l out
       - uses: actions/upload-artifact@v4
         with: { name: 'app-${{ matrix.as }}', path: out, compression-level: 0, retention-days: 1 }
   release:
@@ -74,15 +74,15 @@ jobs:
           cat > notes.md <<'N'
           | Your device | Download |
           |---|---|
-          | Windows | **Break-Cover-Setup.exe** |
-          | Mac, any model | **Break-Cover.dmg** |
-          | Linux | **Break-Cover.AppImage**, or **Break-Cover.deb** for Ubuntu, Mint and Debian |
-          | Android | **Break-Cover.apk** |
+          | Windows | **Cover-Break-Setup.exe** |
+          | Mac, any model | **Cover-Break.dmg** |
+          | Linux | **Cover-Break.AppImage**, or **Cover-Break.deb** for Ubuntu, Mint and Debian |
+          | Android | **Cover-Break.apk** |
 
           The app opens the newest version by itself, so you only need to install it once. How to open it the first time is on the [front page](https://github.com/beef-yogurt/Break-Cover#download).
           N
           cd out
           # no free Mac at GitHub today: the last Mac app stays, since it opens the newest version anyway. Everything else must be new
-          [ -s Break-Cover.dmg ] || gh release download --pattern Break-Cover.dmg || echo 'There is no earlier Mac app either.'
-          for f in Break-Cover-Setup.exe Break-Cover.dmg Break-Cover.AppImage Break-Cover.deb Break-Cover.apk; do [ -s "$f" ] || { echo "$f is missing"; exit 1; }; done
-          gh release create "v$V" --target main --title "Break Cover $V" --notes-file ../notes.md Break-Cover*
+          [ -s Cover-Break.dmg ] || { gh release download --pattern '*.dmg' && mv *.dmg Cover-Break.dmg; } || echo 'There is no earlier Mac app either.'
+          for f in Cover-Break-Setup.exe Cover-Break.dmg Cover-Break.AppImage Cover-Break.deb Cover-Break.apk; do [ -s "$f" ] || { echo "$f is missing"; exit 1; }; done
+          gh release create "v$V" --target main --title "Cover Break $V" --notes-file ../notes.md Cover-Break*

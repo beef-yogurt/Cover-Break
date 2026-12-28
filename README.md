@@ -1,4 +1,4 @@
-![Break Cover](pictures/banner.jpg)
+![Cover Break](pictures/banner.jpg)
 
 A third-person tactical cover shooter. Snap to cover, lean out, and push the line with your squad.
 
@@ -8,10 +8,10 @@ A third-person tactical cover shooter. Snap to cover, lean out, and push the lin
 
 | Your device | Download |
 |---|---|
-| Windows | [**Break-Cover-Setup.exe**](https://github.com/beef-yogurt/Break-Cover/releases/latest/download/Break-Cover-Setup.exe) |
-| Mac, any model | [**Break-Cover.dmg**](https://github.com/beef-yogurt/Break-Cover/releases/latest/download/Break-Cover.dmg) |
-| Linux | [**Break-Cover.AppImage**](https://github.com/beef-yogurt/Break-Cover/releases/latest/download/Break-Cover.AppImage), or [**.deb**](https://github.com/beef-yogurt/Break-Cover/releases/latest/download/Break-Cover.deb) for Ubuntu, Mint and Debian |
-| Android 9 or newer | [**Break-Cover.apk**](https://github.com/beef-yogurt/Break-Cover/releases/latest/download/Break-Cover.apk) |
+| Windows | [**Cover-Break-Setup.exe**](https://github.com/beef-yogurt/Break-Cover/releases/latest/download/Cover-Break-Setup.exe) |
+| Mac, any model | [**Cover-Break.dmg**](https://github.com/beef-yogurt/Break-Cover/releases/latest/download/Cover-Break.dmg) |
+| Linux | [**Cover-Break.AppImage**](https://github.com/beef-yogurt/Break-Cover/releases/latest/download/Cover-Break.AppImage), or [**.deb**](https://github.com/beef-yogurt/Break-Cover/releases/latest/download/Cover-Break.deb) for Ubuntu, Mint and Debian |
+| Android 9 or newer | [**Cover-Break.apk**](https://github.com/beef-yogurt/Break-Cover/releases/latest/download/Cover-Break.apk) |
 | iPhone and iPad | [Play in Safari](https://break-cover-production.up.railway.app) |
 
 Install once: the app opens the newest version by itself. Every version plays in the same rooms.
@@ -21,7 +21,7 @@ Install once: the app opens the newest version by itself. Every version plays in
 The apps are not signed with a paid certificate, so your device asks before it opens one.
 
 - **Windows:** choose **More info**, then **Run anyway**.
-- **Mac:** drag Break Cover into Applications and open it once. Then go to **System Settings**, **Privacy & Security**, scroll down and choose **Open Anyway**.
+- **Mac:** drag Cover Break into Applications and open it once. Then go to **System Settings**, **Privacy & Security**, scroll down and choose **Open Anyway**.
 - **Linux, AppImage:** right-click the file, **Properties**, allow it to run as a program, then double-click it.
 - **Android:** open the file and allow your browser to install apps when it asks. The Android app needs internet; the others also play bots offline.
 
