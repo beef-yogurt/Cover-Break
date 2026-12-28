@@ -1,0 +1,62 @@
+# Break Cover
+
+A third-person tactical cover shooter. Snap to cover, lean out, and push the line with your squad.
+
+### Play in your browser: opening very soon
+
+Windows install: coming soon. The app and the browser version play together in the same rooms.
+
+![A red Dome shield goes up while the squad pushes the crane yard](pictures/pier.jpg)
+
+## Play with bots, friends, or both
+
+- **On your own:** press Play and you are in a match with bots.
+- **With friends:** press Friends, open a room, and share the five letter code or the link. Bots fill the empty places, and nobody needs an account.
+
+| | |
+|---|---|
+| ![Enemies picked out through walls in the market square](pictures/market.jpg) | ![Firing through smoke, where every bullet leaves a hole](pictures/smoke.jpg) |
+| ![Recon soldiers cover a snowy yard](pictures/kettle.jpg) | ![The weapon bench: turn the gun, swap parts, test fire](pictures/customize.jpg) |
+
+## Four ways to play
+
+Every match is 8 against 8.
+
+| Mode | How to win |
+|---|---|
+| Team Deathmatch | First squad to the kill limit |
+| Conquest | Five points in a line. Hold all five, or the most when time runs out |
+| Onslaught | Attack two points, then a third. Then defend them |
+| Holdout | One point, two rounds. Hold it longest |
+
+## In motion
+
+| Knee slide into cover | Bullets open holes in smoke |
+|---|---|
+| ![Sliding on both knees out of a sprint](pictures/slide.webp) | ![Bullets blowing holes through smoke](pictures/smoke.webp) |
+| **Dome shield** | **Scope zoom** |
+| ![The Dome, a whole sphere](pictures/sphere.webp) | ![Zooming a scope in and out](pictures/zoom.webp) |
+
+## Ten maps
+
+<table>
+<tr><td width="50%"><img src="pictures/maps/slate.jpg" alt="Low Tide"><br><b>Low Tide</b><br>Container port in low sun. A crane yard between the warehouses and the quay.</td><td width="50%"><img src="pictures/maps/saffron.jpg" alt="Old Souk"><br><b>Old Souk</b><br>Old market town. Courtyards, arches and roofs to run along.</td></tr>
+<tr><td width="50%"><img src="pictures/maps/ferrow.jpg" alt="Last Train"><br><b>Last Train</b><br>Underground station. Two long ways through that keep meeting, and trains to slip past in.</td><td width="50%"><img src="pictures/maps/cradle.jpg" alt="High Steel"><br><b>High Steel</b><br>Unfinished tower top at sunset. Long roofs, raised firing steps, gantries between.</td></tr>
+<tr><td width="50%"><img src="pictures/maps/kettle.jpg" alt="Whiteout"><br><b>Whiteout</b><br>Power station in snow. Turbine rooms, a gantry over the yard, and a way round both ends.</td><td width="50%"><img src="pictures/maps/cutter.jpg" alt="Black Water"><br><b>Black Water</b><br>Sea platform in a storm. Catwalks over, under and beside everything.</td></tr>
+<tr><td width="50%"><img src="pictures/maps/tinker.jpg" alt="Back Alley"><br><b>Back Alley</b><br>Workshop district at noon. Garages, yards and back alleys knocked into one another.</td><td width="50%"><img src="pictures/maps/linden.jpg" alt="Broken Row"><br><b>Broken Row</b><br>Shelled housing estate. Broken flats at one end of the street, a stalled building site at the other.</td></tr>
+<tr><td width="50%"><img src="pictures/maps/barrow.jpg" alt="Deep Cavern"><br><b>Deep Cavern</b><br>Submarine yard in a rock cavern. Take the high road over the slip or the low road under it.</td><td width="50%"><img src="pictures/maps/alder.jpg" alt="Night Museum"><br><b>Night Museum</b><br>Museum after closing. Climb to the ring and look down through the roof onto the point.</td></tr>
+</table>
+
+## Make it yours
+
+Pick Assault, Recon or Support, each with two abilities and its own weapons. Playing unlocks attachments, camouflage and gear. Nothing can be bought with money.
+
+![Choosing weapons and abilities](pictures/loadout.jpg)
+
+Works with keyboard and mouse, a controller, or touch on a phone. Every key can be changed.
+
+---
+
+This page shows the game. Its source is not published here.
+
+Copyright 2026 beef-yogurt. All rights reserved. Free assets are credited in [CREDITS.md](CREDITS.md).
