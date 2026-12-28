@@ -2,7 +2,7 @@
 
 A third-person tactical cover shooter. Snap to cover, lean out, and push the line with your squad.
 
-### Play in your browser: opening very soon
+### [Play in your browser](https://break-cover-production.up.railway.app)
 
 Windows install: coming soon. The app and the browser version play together in the same rooms.
 
@@ -10,8 +10,8 @@ Windows install: coming soon. The app and the browser version play together in t
 
 ## Play with bots, friends, or both
 
-- **On your own:** press Play and you are in a match with bots.
-- **With friends:** press Friends, open a room, and share the five letter code or the link. Bots fill the empty places, and nobody needs an account.
+- **On your own:** press **Play** and you are in a match with bots.
+- **With friends:** press **Play with friends**, open a room, and share the five letter code or the link. Bots fill the empty places, and nobody needs an account.
 
 | | |
 |---|---|
