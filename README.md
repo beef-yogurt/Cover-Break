@@ -33,6 +33,7 @@ The apps are not signed with a paid certificate, so your device asks before it o
 
 - **On your own:** press **Play** and you are in a match with bots.
 - **With friends:** press **Play with friends**, open a room, and share the five letter code or the link. Bots fill the empty places, and nobody needs an account.
+- **On one screen:** press **Play with friends**, then **Split screen**. The second player needs a controller.
 
 | | |
 |---|---|

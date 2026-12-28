@@ -14,6 +14,7 @@ The game uses these free assets. Thank you to everyone who made them.
 | Bullet passes | Medieval Sound Effects by Ben Jaszczak and Brian Nelson (Still North Media), via sidekick-sounds | CC0 1.0 |
 | Dirt footsteps, body falls, clothing, gun rattle, stone, metal and wood hits, latches and switches | [FilmCow Royalty Free Sound Effects Library](https://filmcow.itch.io/filmcow-sfx) by FilmCow, via [this copy](https://github.com/mcdoolz/filmcow-recorded-sounds) | Royalty-free for personal and commercial projects, no credit needed. Not CC0: not for government or law-enforcement projects or hate groups, and do not re-release the sounds as a sound pack |
 | Squad voices, concrete, wood and snow footsteps | [Kenney](https://kenney.nl): Voiceover Pack, Impact Sounds | CC0 1.0 |
+| Narrator | Made for this game with [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M), a free computer voice by hexgrad | Apache 2.0 |
 | Cello notes for round results, device hum and small mechanisms | Novice Cello, Smol Mechanisms, Fans and Drones (BB) and Electromagnetic Sounds (NazdyNate), via the CC0-Public-Domain-Sounds repository on GitHub | CC0 1.0 |
 | Rock falls, breaking wood, metal steps | 75 CC0 breaking / falling / hit SFX and Warfork CC0 sounds (Team Forbidden), via the CC0-Public-Domain-Sounds repository on GitHub | CC0 1.0 |
 | Harbour ambience | Wind, water and seagull recordings from OpenGameArt; traffic by jjjeahh ([Freesound 319184](https://freesound.org/s/319184/)), via the game-sound-effects package | CC0 1.0 |
