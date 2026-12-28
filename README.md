@@ -4,9 +4,28 @@ A third-person tactical cover shooter. Snap to cover, lean out, and push the lin
 
 ### [Play in your browser](https://break-cover-production.up.railway.app)
 
-### [Download for Windows](https://github.com/beef-yogurt/Break-Cover/releases/latest/download/Break-Cover-Setup.exe)
+## Download
 
-The app and the browser version play together in the same rooms. Windows may say it protected your PC, because the app is not signed: choose **More info**, then **Run anyway**.
+| Your device | Download |
+|---|---|
+| Windows | [**Break-Cover-Setup.exe**](https://github.com/beef-yogurt/Break-Cover/releases/latest/download/Break-Cover-Setup.exe) |
+| Mac, any model | [**Break-Cover.dmg**](https://github.com/beef-yogurt/Break-Cover/releases/latest/download/Break-Cover.dmg) |
+| Linux | [**Break-Cover.AppImage**](https://github.com/beef-yogurt/Break-Cover/releases/latest/download/Break-Cover.AppImage), or [**.deb**](https://github.com/beef-yogurt/Break-Cover/releases/latest/download/Break-Cover.deb) for Ubuntu, Mint and Debian |
+| Android 9 or newer | [**Break-Cover.apk**](https://github.com/beef-yogurt/Break-Cover/releases/latest/download/Break-Cover.apk) |
+| iPhone and iPad | [Play in Safari](https://break-cover-production.up.railway.app) |
+
+Install once: the app opens the newest version by itself. Every version plays in the same rooms.
+
+<details><summary><b>Opening it the first time</b></summary>
+
+The apps are not signed with a paid certificate, so your device asks before it opens one.
+
+- **Windows:** choose **More info**, then **Run anyway**.
+- **Mac:** drag Break Cover into Applications and open it once. Then go to **System Settings**, **Privacy & Security**, scroll down and choose **Open Anyway**.
+- **Linux, AppImage:** right-click the file, **Properties**, allow it to run as a program, then double-click it.
+- **Android:** open the file and allow your browser to install apps when it asks. The Android app needs internet; the others also play bots offline.
+
+</details>
 
 ![A red Dome shield goes up while the squad pushes the crane yard](pictures/pier.jpg)
 
