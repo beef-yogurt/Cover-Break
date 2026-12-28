@@ -1,4 +1,4 @@
-# Break Cover
+<h1><img src="pictures/logo.png" alt="Break Cover" width="420"></h1>
 
 A third-person tactical cover shooter. Snap to cover, lean out, and push the line with your squad.
 
@@ -27,7 +27,7 @@ The apps are not signed with a paid certificate, so your device asks before it o
 
 </details>
 
-![A red Dome shield goes up while the squad pushes the crane yard](pictures/pier.jpg)
+![The squad pushes the point in the crane yard](pictures/pier.jpg)
 
 ## Play with bots, friends, or both
 
@@ -36,8 +36,8 @@ The apps are not signed with a paid certificate, so your device asks before it o
 
 | | |
 |---|---|
-| ![Enemies picked out through walls in the market square](pictures/market.jpg) | ![Firing through smoke, where every bullet leaves a hole](pictures/smoke.jpg) |
-| ![Recon soldiers cover a snowy yard](pictures/kettle.jpg) | ![The weapon bench: turn the gun, swap parts, test fire](pictures/customize.jpg) |
+| ![Holding the market square with a machine gun](pictures/market.jpg) | ![An enemy marked through a cloud of smoke](pictures/smoke.jpg) |
+| ![Firing over cover in a snowy yard](pictures/kettle.jpg) | ![The weapon bench: turn the gun, swap parts, test fire](pictures/customize.jpg) |
 
 ## Four ways to play
 
@@ -71,6 +71,8 @@ Every match is 8 against 8.
 ## Make it yours
 
 Pick Assault, Recon or Support, each with two abilities and its own weapons. Playing unlocks attachments, camouflage and gear. Nothing can be bought with money.
+
+![The main menu](pictures/menu.jpg)
 
 ![Choosing weapons and abilities](pictures/loadout.jpg)
 

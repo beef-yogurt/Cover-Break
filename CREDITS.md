@@ -19,5 +19,5 @@ The game uses these free assets. Thank you to everyone who made them.
 | Harbour ambience | Wind, water and seagull recordings from OpenGameArt; traffic by jjjeahh ([Freesound 319184](https://freesound.org/s/319184/)), via the game-sound-effects package | CC0 1.0 |
 | EMP, cloak and whoosh layers | SFX Kit by Wyzowl, via @fastmotion/sfx | CC0 1.0 |
 | 45 scanned props: barriers, drums, crates, pallets, cable drums, plants, street and workshop clutter | [Poly Haven](https://polyhaven.com), via [real-3d-models](https://github.com/ChrisWu132/real-3d-models)| CC0 1.0 |
-| Fonts: Barlow and Barlow Condensed | Jeremy Tribby, via Fontsource | SIL Open Font License 1.1 |
+| The game's lettering, and the letters of the logo | [Archivo](https://github.com/Omnibus-Type/Archivo) by The Archivo Project Authors | SIL Open Font License 1.1 |
 | three.js, PeerJS, meshoptimizer | Their authors | MIT |
