@@ -8,10 +8,10 @@ A third-person tactical cover shooter. Snap to cover, lean out, and push the lin
 
 | Your device | Download |
 |---|---|
-| Windows | [**Cover-Break-Setup.exe**](https://github.com/beef-yogurt/Break-Cover/releases/latest/download/Cover-Break-Setup.exe) |
-| Mac, any model | [**Cover-Break.dmg**](https://github.com/beef-yogurt/Break-Cover/releases/latest/download/Cover-Break.dmg) |
-| Linux | [**Cover-Break.AppImage**](https://github.com/beef-yogurt/Break-Cover/releases/latest/download/Cover-Break.AppImage), or [**.deb**](https://github.com/beef-yogurt/Break-Cover/releases/latest/download/Cover-Break.deb) for Ubuntu, Mint and Debian |
-| Android 9 or newer | [**Cover-Break.apk**](https://github.com/beef-yogurt/Break-Cover/releases/latest/download/Cover-Break.apk) |
+| Windows | [**Cover-Break-Setup.exe**](https://github.com/beef-yogurt/Cover-Break/releases/latest/download/Cover-Break-Setup.exe) |
+| Mac, any model | [**Cover-Break.dmg**](https://github.com/beef-yogurt/Cover-Break/releases/latest/download/Cover-Break.dmg) |
+| Linux | [**Cover-Break.AppImage**](https://github.com/beef-yogurt/Cover-Break/releases/latest/download/Cover-Break.AppImage), or [**.deb**](https://github.com/beef-yogurt/Cover-Break/releases/latest/download/Cover-Break.deb) for Ubuntu, Mint and Debian |
+| Android 9 or newer | [**Cover-Break.apk**](https://github.com/beef-yogurt/Cover-Break/releases/latest/download/Cover-Break.apk) |
 | iPhone and iPad | [Play in Safari](https://break-cover-production.up.railway.app) |
 
 Install once: the app opens the newest version by itself. Every version plays in the same rooms.

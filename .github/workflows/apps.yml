@@ -39,7 +39,7 @@ jobs:
         shell: bash
         run: |
           mkdir app && cd app && curl -sf --retry 5 --max-time 300 -o parts.tgz "$GAME/app/parts.tgz" && tar -xzf parts.tgz && rm parts.tgz
-          npm pkg set repository="github:beef-yogurt/Break-Cover"
+          npm pkg set repository="github:beef-yogurt/Cover-Break"
           npm ci --no-audit --no-fund && npx electron-builder --${{ matrix.as }} --publish never
         env: { CSC_IDENTITY_AUTO_DISCOVERY: 'false' }
       - name: Install it and start it, like a player would (Windows)
@@ -79,7 +79,7 @@ jobs:
           | Linux | **Cover-Break.AppImage**, or **Cover-Break.deb** for Ubuntu, Mint and Debian |
           | Android | **Cover-Break.apk** |
 
-          The app opens the newest version by itself, so you only need to install it once. How to open it the first time is on the [front page](https://github.com/beef-yogurt/Break-Cover#download).
+          The app opens the newest version by itself, so you only need to install it once. How to open it the first time is on the [front page](https://github.com/beef-yogurt/Cover-Break#download).
           N
           cd out
           # no free Mac at GitHub today: the last Mac app stays, since it opens the newest version anyway. Everything else must be new
