@@ -59,7 +59,7 @@ Every match is 8 against 8.
 | **Dome shield** | **Scope zoom** |
 | ![The Dome, a whole sphere](pictures/sphere.webp) | ![Zooming a scope in and out](pictures/zoom.webp) |
 
-## Eleven maps
+## Twelve maps
 
 Every mode is played on maps of its own size.
 
@@ -74,7 +74,7 @@ Every mode is played on maps of its own size.
 
 <table>
 <tr><td width="50%"><img src="pictures/maps/slate.jpg" alt="Low Tide"><br><b>Low Tide</b><br>Container port in low sun. Fight along the quay, through a gate of containers, and out the other side.</td><td width="50%"><img src="pictures/maps/cutter.jpg" alt="Black Water"><br><b>Black Water</b><br>Sea platform in a storm. Two decks joined by a narrow waist, with catwalks from room to room.</td></tr>
-<tr><td width="50%"><img src="pictures/maps/linden.jpg" alt="Broken Row"><br><b>Broken Row</b><br>Shelled housing estate. Broken flats line both sides, and every wall in the street is something to hide behind.</td></tr>
+<tr><td width="50%"><img src="pictures/maps/linden.jpg" alt="Broken Row"><br><b>Broken Row</b><br>Shelled housing estate. Broken flats line both sides, and every wall in the street is something to hide behind.</td><td width="50%"><img src="pictures/maps/birch.jpg" alt="Split Timber"><br><b>Split Timber</b><br>Sawmill deep in the pines. Log yard on one side, drying sheds on the other, and the saw hall in the middle.</td></tr>
 </table>
 
 ### Large, for Conquest
