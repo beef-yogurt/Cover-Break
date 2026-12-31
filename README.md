@@ -59,14 +59,29 @@ Every match is 8 against 8.
 | **Dome shield** | **Scope zoom** |
 | ![The Dome, a whole sphere](pictures/sphere.webp) | ![Zooming a scope in and out](pictures/zoom.webp) |
 
-## Ten maps
+## Eleven maps
+
+Every mode is played on maps of its own size.
+
+### Small, for Team Deathmatch
 
 <table>
-<tr><td width="50%"><img src="pictures/maps/slate.jpg" alt="Low Tide"><br><b>Low Tide</b><br>Container port in low sun. A crane yard between the warehouses and the quay.</td><td width="50%"><img src="pictures/maps/saffron.jpg" alt="Old Souk"><br><b>Old Souk</b><br>Old market town. Courtyards, arches and roofs to run along.</td></tr>
 <tr><td width="50%"><img src="pictures/maps/ferrow.jpg" alt="Last Train"><br><b>Last Train</b><br>Underground station. Two long ways through that keep meeting, and trains to slip past in.</td><td width="50%"><img src="pictures/maps/cradle.jpg" alt="High Steel"><br><b>High Steel</b><br>Unfinished tower top at sunset. Long roofs, raised firing steps, gantries between.</td></tr>
-<tr><td width="50%"><img src="pictures/maps/kettle.jpg" alt="Whiteout"><br><b>Whiteout</b><br>Power station in snow. Turbine rooms, a gantry over the yard, and a way round both ends.</td><td width="50%"><img src="pictures/maps/cutter.jpg" alt="Black Water"><br><b>Black Water</b><br>Sea platform in a storm. Catwalks over, under and beside everything.</td></tr>
-<tr><td width="50%"><img src="pictures/maps/tinker.jpg" alt="Back Alley"><br><b>Back Alley</b><br>Workshop district at noon. Garages, yards and back alleys knocked into one another.</td><td width="50%"><img src="pictures/maps/linden.jpg" alt="Broken Row"><br><b>Broken Row</b><br>Shelled housing estate. Broken flats at one end of the street, a stalled building site at the other.</td></tr>
-<tr><td width="50%"><img src="pictures/maps/barrow.jpg" alt="Deep Cavern"><br><b>Deep Cavern</b><br>Submarine yard in a rock cavern. Take the high road over the slip or the low road under it.</td><td width="50%"><img src="pictures/maps/alder.jpg" alt="Night Museum"><br><b>Night Museum</b><br>Museum after closing. Climb to the ring and look down through the roof onto the point.</td></tr>
+<tr><td width="50%"><img src="pictures/maps/tinker.jpg" alt="Back Alley"><br><b>Back Alley</b><br>Workshop district at noon. Garages, yards and back alleys knocked into one another.</td><td width="50%"><img src="pictures/maps/alder.jpg" alt="Night Museum"><br><b>Night Museum</b><br>Museum after closing. Climb to the ring and look down through the roof onto the point.</td></tr>
+</table>
+
+### Medium, for Onslaught and Holdout
+
+<table>
+<tr><td width="50%"><img src="pictures/maps/slate.jpg" alt="Low Tide"><br><b>Low Tide</b><br>Container port in low sun. Fight along the quay, through a gate of containers, and out the other side.</td><td width="50%"><img src="pictures/maps/cutter.jpg" alt="Black Water"><br><b>Black Water</b><br>Sea platform in a storm. Two decks joined by a narrow waist, with catwalks from room to room.</td></tr>
+<tr><td width="50%"><img src="pictures/maps/linden.jpg" alt="Broken Row"><br><b>Broken Row</b><br>Shelled housing estate. Broken flats line both sides, and every wall in the street is something to hide behind.</td></tr>
+</table>
+
+### Large, for Conquest
+
+<table>
+<tr><td width="50%"><img src="pictures/maps/port.jpg" alt="Open Port"><br><b>Open Port</b><br>The whole harbour, 198 by 90 metres. Three lanes, long shots down the quay and close fights in the sheds.</td><td width="50%"><img src="pictures/maps/saffron.jpg" alt="Old Souk"><br><b>Old Souk</b><br>Old market town, 198 metres end to end. It bends: up one side of town, through the square, down the other.</td></tr>
+<tr><td width="50%"><img src="pictures/maps/kettle.jpg" alt="Whiteout"><br><b>Whiteout</b><br>Power station in snow, the longest map of all. Yard after yard, turbine rooms on both sides, and a narrow way through the middle.</td><td width="50%"><img src="pictures/maps/barrow.jpg" alt="Deep Cavern"><br><b>Deep Cavern</b><br>Submarine yard in a rock cavern. Two great halls and a gap between them. Take the gantry or go under it.</td></tr>
 </table>
 
 ## Make it yours
