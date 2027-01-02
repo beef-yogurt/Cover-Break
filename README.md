@@ -60,7 +60,7 @@ Every match is 8 against 8.
 | **Dome shield** | **Scope zoom** |
 | ![The Dome, a whole sphere](pictures/sphere.webp) | ![Zooming a scope in and out](pictures/zoom.webp) |
 
-## Twelve maps
+## Sixteen maps
 
 Every mode is played on maps of its own size.
 
@@ -71,7 +71,7 @@ Every mode is played on maps of its own size.
 <tr><td width="50%"><img src="pictures/maps/tinker.jpg" alt="Back Alley"><br><b>Back Alley</b><br>Workshop district at noon. Garages, yards and back alleys knocked into one another.</td><td width="50%"><img src="pictures/maps/alder.jpg" alt="Night Museum"><br><b>Night Museum</b><br>Museum after closing. Climb to the ring and look down through the roof onto the point.</td></tr>
 </table>
 
-### Medium, for Onslaught, Holdout and Sabotage
+### Medium, for Onslaught and Holdout
 
 <table>
 <tr><td width="50%"><img src="pictures/maps/slate.jpg" alt="Low Tide"><br><b>Low Tide</b><br>Container port in low sun. Fight along the quay, through a gate of containers, and out the other side.</td><td width="50%"><img src="pictures/maps/cutter.jpg" alt="Black Water"><br><b>Black Water</b><br>Sea platform in a storm. Two decks joined by a narrow waist, with catwalks from room to room.</td></tr>
@@ -83,6 +83,13 @@ Every mode is played on maps of its own size.
 <table>
 <tr><td width="50%"><img src="pictures/maps/port.jpg" alt="Open Port"><br><b>Open Port</b><br>The whole harbour, 198 by 90 metres. Three lanes, long shots down the quay and close fights in the sheds.</td><td width="50%"><img src="pictures/maps/saffron.jpg" alt="Old Souk"><br><b>Old Souk</b><br>Old market town, 198 metres end to end. It bends: up one side of town, through the square, down the other.</td></tr>
 <tr><td width="50%"><img src="pictures/maps/kettle.jpg" alt="Whiteout"><br><b>Whiteout</b><br>Power station in snow, the longest map of all. Yard after yard, turbine rooms on both sides, and a narrow way through the middle.</td><td width="50%"><img src="pictures/maps/barrow.jpg" alt="Deep Cavern"><br><b>Deep Cavern</b><br>Submarine yard in a rock cavern. Two great halls and a gap between them. Take the gantry or go under it.</td></tr>
+</table>
+
+### Made for Sabotage
+
+<table>
+<tr><td width="50%"><img src="pictures/maps/gate.jpg" alt="Copper Gate"><br><b>Copper Gate</b><br>Walled town, 192 by 108 metres. Cross the market over its roofs, or come up behind A through the cistern and behind B through the drain.</td><td width="50%"><img src="pictures/maps/stack.jpg" alt="Cold Stack"><br><b>Cold Stack</b><br>Power station in snow. A is inside the turbine hall, B in the yard behind it, and one road runs all the way round both.</td></tr>
+<tr><td width="50%"><img src="pictures/maps/dock.jpg" alt="Dry Dock"><br><b>Dry Dock</b><br>Cavern dockyard. A is out on the deep berth, B inside the pump hall. Go over the slip on the gantry, under it, or up through the bilge tunnel.</td><td width="50%"><img src="pictures/maps/mile.jpg" alt="Tin Mile"><br><b>Tin Mile</b><br>A whole street of workshops at noon. Nearly every one is open at both ends, so somebody can always get behind you.</td></tr>
 </table>
 
 ## Make it yours
