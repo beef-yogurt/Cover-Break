@@ -40,7 +40,7 @@ The apps are not signed with a paid certificate, so your device asks before it o
 | ![Holding the market square with a machine gun](pictures/market.jpg) | ![An enemy marked through a cloud of smoke](pictures/smoke.jpg) |
 | ![Firing over cover in a snowy yard](pictures/kettle.jpg) | ![The weapon bench: turn the gun, swap parts, test fire](pictures/customize.jpg) |
 
-## Four ways to play
+## Five ways to play
 
 Every match is 8 against 8.
 
@@ -50,6 +50,7 @@ Every match is 8 against 8.
 | Conquest | Five points in a line. Hold all five, or the most when time runs out |
 | Onslaught | Attack two points, then a third. Then defend them |
 | Holdout | One point, two rounds. Hold it longest |
+| Sabotage | Plant the bomb at A or B, or stop them. One life a round |
 
 ## In motion
 
@@ -70,7 +71,7 @@ Every mode is played on maps of its own size.
 <tr><td width="50%"><img src="pictures/maps/tinker.jpg" alt="Back Alley"><br><b>Back Alley</b><br>Workshop district at noon. Garages, yards and back alleys knocked into one another.</td><td width="50%"><img src="pictures/maps/alder.jpg" alt="Night Museum"><br><b>Night Museum</b><br>Museum after closing. Climb to the ring and look down through the roof onto the point.</td></tr>
 </table>
 
-### Medium, for Onslaught and Holdout
+### Medium, for Onslaught, Holdout and Sabotage
 
 <table>
 <tr><td width="50%"><img src="pictures/maps/slate.jpg" alt="Low Tide"><br><b>Low Tide</b><br>Container port in low sun. Fight along the quay, through a gate of containers, and out the other side.</td><td width="50%"><img src="pictures/maps/cutter.jpg" alt="Black Water"><br><b>Black Water</b><br>Sea platform in a storm. Two decks joined by a narrow waist, with catwalks from room to room.</td></tr>
@@ -86,7 +87,7 @@ Every mode is played on maps of its own size.
 
 ## Make it yours
 
-Pick Assault, Recon or Support, each with two abilities and its own weapons. Playing unlocks attachments, camouflage and gear. Nothing can be bought with money.
+Pick Assault, Recon or Support, each with two abilities and its own weapons. Playing unlocks attachments, camouflage and gear, and no gun is simply better than another. Nothing can be bought with money. Try everything on the firing range first.
 
 ![The main menu](pictures/menu.jpg)
 
